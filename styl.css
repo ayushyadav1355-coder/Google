@@ -1,0 +1,80 @@
+
+       
+        /* 1. Basic Layout */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center; /* Centers text and images */
+            margin: 0;
+            padding: 0;
+            display: flex; /* Enables easy alignment */
+            flex-direction: column;
+            height: 100vh; /* Full screen height */
+        }
+
+        /* 2. Header (Top Right Links) */
+        header {
+            padding: 20px;
+            text-align: right; /* Pushes links to the right */
+        }
+        
+        header a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 15px;
+            font-size: 13px;
+        }
+
+        /* 3. Main Center Area */
+        main {
+            flex: 1; /* Takes up remaining space to push footer down */
+            display: flex;
+            flex-direction: column; /* Stack Logo on top of Search */
+            align-items: center; /* Center horizontally */
+            justify-content: center; /* Center vertically */
+        }
+
+        img {
+            width: 272px; /* Logo width */
+            margin-bottom: 20px;
+        }
+
+        /* The Search Box */
+        input {
+            width: 500px;
+            padding: 12px 20px;
+            border-radius: 24px; /* Rounded corners */
+            border: 1px solid #dfe1e5;
+            font-size: 16px;
+            outline: none; /* Removes default blue border on click */
+        }
+
+        input:hover {
+            box-shadow: 0 1px 6px rgba(0,0,0,0.2); /* Shadow effect */
+        }
+
+        /* The Buttons below search */
+        .buttons {
+            margin-top: 25px;
+        }
+
+        button {
+            background-color: #f8f9fa;
+            border: 1px solid #f8f9fa;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 4px;
+            color: #3c4043;
+        }
+
+        button:hover {
+            border-color: #dadce0;
+        }
+
+        /* 4. Footer */
+        footer {
+            background-color: #f2f2f2;
+            padding: 15px;
+            color: #70757a;
+            font-size: 14px;
+        }
